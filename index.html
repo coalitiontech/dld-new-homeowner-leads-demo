@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Public Records Leads | Door Locks Direct</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-locked">
+
+<!-- Password gate -->
+<div class="gate" id="gate">
+  <div class="gate-bar">
+    <img src="assets/dld-logo.webp" alt="Door Locks Direct" width="1029" height="452">
+  </div>
+  <form class="gate-form" id="gate-form" autocomplete="off">
+    <h1>Public Records Leads</h1>
+    <p>This dashboard is password protected. Enter the password you were sent to continue.</p>
+    <label for="gate-input">Password</label>
+    <div class="gate-row">
+      <input type="password" id="gate-input" autofocus spellcheck="false">
+      <button type="submit" class="btn btn-primary">Open dashboard</button>
+    </div>
+    <p class="gate-error" id="gate-error" role="alert" hidden>That password isn't right. Check the spelling and capitalization.</p>
+  </form>
+</div>
+
+<!-- App -->
+<div class="app" id="app" hidden>
+  <header class="top">
+    <div class="top-inner">
+      <img class="top-logo" src="assets/dld-logo.webp" alt="Door Locks Direct" width="1029" height="452">
+      <span class="top-title">Public Records Leads</span>
+      <span class="top-meta" id="top-meta"></span>
+    </div>
+  </header>
+
+  <div class="notice">
+    <div class="notice-inner">
+      Real records from government open-data sources. Companies and their listed contacts are named; private homeowners are not. Fixed 30-day snapshot: this page does not fetch new data, and nothing is sent from it.
+    </div>
+  </div>
+
+  <nav class="tabs" aria-label="Sections">
+    <div class="tabs-inner" id="tabs">
+      <button type="button" class="tab" data-tab="leads" aria-current="page">Leads</button>
+      <button type="button" class="tab" data-tab="sources">Sources</button>
+      <button type="button" class="tab" data-tab="catalog">Catalog</button>
+      <button type="button" class="tab" data-tab="method">Method</button>
+    </div>
+  </nav>
+
+  <main class="main" id="main"></main>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="data/leads.js"></script>
+<script src="data/catalog.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

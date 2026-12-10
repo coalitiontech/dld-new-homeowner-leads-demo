@@ -1,0 +1,11 @@
+{
+  "name": "dld-new-homeowner-leads-demo",
+  "private": true,
+  "type": "module",
+  "description": "Public-records lead dashboard for Door Locks Direct",
+  "scripts": {
+    "leads": "node scripts/fetch-leads.mjs",
+    "catalog": "node scripts/fetch-catalog.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
